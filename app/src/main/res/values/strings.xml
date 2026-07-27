@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi Snap</string>
+    <string name="scan_paper">Scan WiFi Paper</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_gallery">Choose from Gallery</string>
+    <string name="scan_wifi">Scan WiFi Networks</string>
+    <string name="connect">Connect</string>
+    <string name="ssid_label">Network (SSID)</string>
+    <string name="password_label">Password</string>
+    <string name="raw_text_label">Detected Text</string>
+    <string name="networks_label">Available Networks</string>
+    <string name="status_idle">Snap a photo of the restaurant WiFi sign</string>
+    <string name="status_processing">Reading text from image…</string>
+    <string name="status_found">Credentials found — scan networks to connect</string>
+    <string name="status_not_found">Could not find SSID/password. Edit fields manually.</string>
+    <string name="status_connecting">Requesting connection…</string>
+    <string name="status_connected">Connected!</string>
+    <string name="status_failed">Connection failed</string>
+    <string name="permission_camera_rationale">Camera access is needed to photograph the WiFi sign.</string>
+    <string name="permission_location_rationale">Location permission is required by Android to scan WiFi networks.</string>
+</resources>
